@@ -6,7 +6,7 @@
   "previous_target_commit": "2c0cfc09aec57581b69f035b5a884d134c33150e",
   "backup_tag": "archive/site-before-anonymous-migration-20261109",
   "imported_at": "2026-11-09T20:12:14.654580+08:00",
-  "content_changes": "index.html, _next/static/css/20c3f2f8edbdd7ef.css and robots.txt were edited after import on 2026-11-09 and 2026-11-10 to credit the real author list, add the affiliation and contribution-key legend, break the author line before Ziyuan Jiao, remove the anonymous venue line, allow search indexing, add the social preview tags, and drop the on-page disclaimer prose; all other files remain byte-for-byte copies of the source.",
+  "content_changes": "index.html, _next/static/css/20c3f2f8edbdd7ef.css and robots.txt were edited after import on 2026-11-09 and 2026-11-10 to credit the real author list, add the affiliation and contribution-key legend, break the author line before Ziyuan Jiao, remove the anonymous venue line, allow search indexing, add the social preview tags, and drop the on-page disclaimer prose; all other files remain byte-for-byte copies of the source. On 2026-12-09 the author name Ruilin Zhang was linked to his homepage.",
   "files": [
     {
       "path": ".nojekyll",
@@ -23,10 +23,10 @@
     },
     {
       "path": "index.html",
-      "size": 14626,
-      "sha256": "d23a2da973c8ae11ea4cb39edc79f2763631acfe8707962e3271a7bb74f1d85c",
+      "size": 14670,
+      "sha256": "e6d23d15c7d849c5d1906e70661835ccc31a90bb10311a5e596c893695ecc753",
       "source_git_blob": "80acee25f4d87f65a9052c75df5219108ac8f78a",
-      "edited_after_import": "2026-11-09"
+      "edited_after_import": "2026-12-09"
     },
     {
       "path": "og.png",
